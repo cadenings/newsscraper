@@ -1,37 +1,37 @@
 # Last successful run
 
-2026-11-29 19:54 UTC
+2026-12-01 00:57 UTC
 
 ```
 Supabase project: https://rdbacvpzilkrdfmzbeuw.supabase.co
-Total articles stored : 49658
-From the last 24h     : 409
-Oldest published      : 2026-08-31T19:56:16Z
-Newest published      : 2026-11-29T19:34:12Z
+Total articles stored : 49498
+From the last 24h     : 567
+Oldest published      : 2026-09-02T01:00:00Z
+Newest published      : 2026-12-01T00:55:29Z
 
 By source:
-  7542  Wires: Trade & tariffs
-  6953  Wires: Inflation
-  6915  Wires: Jobs & growth
-  6264  Wires: Oil & energy
-  5438  Wires: Fed & rates
-  4571  Wires: Bonds & yields
-  2130  CNBC Top News
-  1695  The Guardian Business
-  1531  Wires: Asia & China economy
+  7541  Wires: Trade & tariffs
+  6944  Wires: Inflation
+  6906  Wires: Jobs & growth
+  6295  Wires: Oil & energy
+  5422  Wires: Fed & rates
+  4506  Wires: Bonds & yields
+  2125  CNBC Top News
+  1668  The Guardian Business
+  1522  Wires: Asia & China economy
   1429  CNA Business
-  1138  NYT Business
-   966  BBC Business
-   962  FT Home
-   773  Yahoo Finance
-   680  MarketWatch Top Stories
+  1137  NYT Business
+   961  BBC Business
+   961  FT Home
+   740  Yahoo Finance
+   671  MarketWatch Top Stories
    121  Bank of Japan
     93  NYT Economy
-    93  CNBC Finance
-    82  The Economist: Finance & Economics
-    81  CNBC Economy
-    76  ECB Press
-    45  Bank of England
+    92  CNBC Finance
+    82  CNBC Economy
+    81  The Economist: Finance & Economics
+    75  ECB Press
+    46  Bank of England
     36  Federal Reserve
     31  EIA Today in Energy
     12  BEA (US GDP/PCE)
